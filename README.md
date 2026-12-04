@@ -18,7 +18,7 @@
 
 ![](https://img.shields.io/badge/Degree-BS%20Computer%20Science-5B21B6?style=for-the-badge)
 
-![](https://img.shields.io/badge/Semester-3nd-6D28D9?style=for-the-badge)
+![](https://img.shields.io/badge/Semester-3rd-6D28D9?style=for-the-badge)
 
 ![](https://img.shields.io/badge/Expected%20Graduation-2029-4F46E5?style=for-the-badge)
 
